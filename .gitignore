@@ -1,0 +1,32 @@
+## .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Bb]in/
+[Oo]bj/
+
+## Rider
+.idea/
+
+## VS Code
+.vscode/
+
+## Локальные настройки и БД
+appsettings.Development.json
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+## OS
+Thumbs.db
+.DS_Store
